@@ -96,7 +96,15 @@ Cyclistic-Bike-Share-Analysis/
 ---
 
 ## 📷 Dashboard Preview
-Replace this section with screenshots of Dashboard 1 and Dashboard 2.
+<img width="1470" height="956" alt="Executive Summary" src="https://github.com/user-attachments/assets/d737e1b1-fd92-4968-98aa-463a85fe0044" />
+<p align="center">
+  <b>Figure 1.</b> Executive Dashboard
+</p>
+
+<img width="1470" height="956" alt="Rider Behavior   Station Analysis" src="https://github.com/user-attachments/assets/9c438767-647d-40a0-9a0c-5675d1d64886" />
+<p align="center">
+  <b>Figure 2.</b> Rider Behavior & Station Analysis Dashboard
+</p>
 
 ---
 
