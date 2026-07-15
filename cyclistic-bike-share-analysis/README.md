@@ -127,5 +127,5 @@ https://public.tableau.com/views/BikeShareAnalysisAnnualMembersvs_CasualRiders/D
 
 B.Tech – Computer Science & Communication Engineering
 
-Google Data Analytics Professional Certificate (In Progress)
+Google Data Analytics Professional Certificate (Completed)
 
