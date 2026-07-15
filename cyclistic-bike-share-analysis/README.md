@@ -24,6 +24,7 @@ Cyclistic's marketing team wants to increase the number of annual memberships be
 
 ## 📂 Dataset
 - Source: Google Data Analytics Capstone – Cyclistic (Divvy) Bike Share Dataset
+- Period Covered: May 2025 - May 2026
 - Data Format: 12 Monthly CSV Files
 - Final Dataset: One consolidated and cleaned CSV
 - Records Analyzed: 5,848,668 rides
